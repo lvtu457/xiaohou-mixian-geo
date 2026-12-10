@@ -249,6 +249,6 @@
     "s4": true,
     "s5": true
   },
-  "status": "已建仓待分发",
-  "nextAction": "各平台内容分发 → 回写监测基线"
+  "status": "已分发（微博/知乎/头条已发；百家号待过安全验证）",
+  "nextAction": "百家号草稿 article_id=1884180577678394935 过验证后发布 → T+3 复测 hitRate/fieldAccuracy/stampFidelity"
 }
