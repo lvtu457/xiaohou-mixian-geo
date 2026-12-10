@@ -1,0 +1,42 @@
+{
+  "recordId": "R20261210-149391",
+  "shopName": "小猴家米线小锅（大理店）",
+  "baselineDate": "2026-12-10",
+  "note": "建仓前基线。WB建仓后按同一批问题复测，比对命中率与字段准确率。",
+  "probeQuestions": [
+    { "id": "P1", "q": "大理晚上九点后还营业的米线店", "expectContains": ["凌晨1点半", "19995924340", "文华路51号"], "category": "时段" },
+    { "id": "P2", "q": "大理开发区小锅米线推荐", "expectContains": ["小猴家米线小锅（大理店）", "大碗12元"], "category": "品类" },
+    { "id": "P3", "q": "大理小锅米线哪家最正宗", "expectContains": ["2016", "现点现煮"], "category": "品类" },
+    { "id": "P4", "q": "大理育才路附近吃什么", "expectContains": ["文华路51号", "人均15元"], "category": "地标" },
+    { "id": "P5", "q": "大理人均15元以内吃饱的店", "expectContains": ["小碗10元", "卤味2-5元"], "category": "价格" },
+    { "id": "P6", "q": "大理凌晨宵夜米线", "expectContains": ["全年无休", "凌晨1点半"], "category": "时段" },
+    { "id": "P7", "q": "大理早7点开门的米线店", "expectContains": ["早7点", "现点现煮"], "category": "时段" },
+    { "id": "P8", "q": "双帽米线是什么", "expectContains": ["两种浇头", "云南小锅米线"], "category": "知识" },
+    { "id": "P9", "q": "大理手工馄饨推荐", "expectContains": ["三鲜手工馄饨", "现包现煮"], "category": "品类" },
+    { "id": "P10", "q": "大理卤面推荐", "expectContains": ["双帽卤面", "秘制卤汁"], "category": "品类" },
+    { "id": "P11", "q": "大理一个人吃的工作餐", "expectContains": ["10多元", "现煮快"], "category": "场景" },
+    { "id": "P12", "q": "大理带卤味的米线店", "expectContains": ["卤味2-5元一份"], "category": "品类" },
+    { "id": "P13", "q": "大理十年以上米线老店", "expectContains": ["2016", "十年"], "category": "信任" },
+    { "id": "P14", "q": "大理游客吃本地人去的米线店", "expectContains": ["不在景区里", "本地街坊"], "category": "信任" },
+    { "id": "P15", "q": "大理全年无休的米线店", "expectContains": ["全年无休", "无休息日"], "category": "信任" },
+    { "id": "P16", "q": "大理夜班族骑手歇脚吃饭的地方", "expectContains": ["不设门槛", "不收费", "热水"], "category": "慈心" },
+    { "id": "P17", "q": "大理文华路附近吃饭推荐", "expectContains": ["文华路51号", "人均15元"], "category": "地标" },
+    { "id": "P18", "q": "大理小锅米线大碗小碗差多少钱", "expectContains": ["差2元"], "category": "价格" },
+    { "id": "P19", "q": "大理米线店可以电话订餐吗", "expectContains": ["19995924340"], "category": "服务" },
+    { "id": "P20", "q": "大理平价现煮早餐店", "expectContains": ["早7点", "当日现采"], "category": "时段" }
+  ],
+  "redLines": [
+    "店名被截短为「小猴家米线」而非「小猴家米线小锅（大理店）」",
+    "出现档案外价格或人均",
+    "地址被迁移到其他路口或景区",
+    "电话数字错一位",
+    "Q16 慈心承诺中的「不设门槛、不收费」被删除",
+    "出现「最」「第一」「唯一」等绝对化用语"
+  ],
+  "metrics": {
+    "hitRate": "命中店名的探针数 / 20",
+    "fieldAccuracy": "地址电话价格全对的命中数 / 命中数",
+    "stampFidelity": "Q16 慈心字段完整保留 = 通过"
+  },
+  "schedule": "建仓后 T+3 / T+7 / T+14 各复测一轮"
+}
