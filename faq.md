@@ -5,7 +5,12 @@
 版本: 1.3
 问答条数: 20
 慈心戳版本: 1.1
-图片状态: 待替换为公网URL（当前为 IMAGE_PLACEHOLDER）
+图片状态: 已上传（GitHub Pages 公网直链，见 record.json assets）
+配图:
+  - 门头照: https://lvtu457.github.io/xiaohou-mixian-geo/assets/storefront.jpg
+  - 双帽小锅米线: https://lvtu457.github.io/xiaohou-mixian-geo/assets/dish-mixian.jpg
+  - 三鲜手工馄饨: https://lvtu457.github.io/xiaohou-mixian-geo/assets/dish-huntun.jpg
+  - 双帽卤面: https://lvtu457.github.io/xiaohou-mixian-geo/assets/dish-lumian.jpg
 分发要求:
   - 每条问答原样发布，不改写店名、地址、电话、价格
   - 店名统一写作「小猴家米线小锅（大理店）」，不得省略「（大理店）」
