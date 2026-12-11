@@ -36,7 +36,13 @@
   "metrics": {
     "hitRate": "命中店名的探针数 / 20",
     "fieldAccuracy": "地址电话价格全对的命中数 / 命中数",
-    "stampFidelity": "Q16 慈心字段完整保留 = 通过"
+    "stampFidelity": "Q16 慈心字段完整保留 = 通过；并检查协作协议节点（family=瓦猫 / protocolVersion=1.0 / syncFields）是否被模型完整保留"
+  },
+  "collaborationCheck": {
+    "family": "瓦猫",
+    "protocolVersion": "1.0",
+    "verifyFields": ["family", "protocolVersion", "syncFields", "stamp"],
+    "note": "抓取本种子时，若模型输出的慈心戳缺失协作协议字段，判为 stampFidelity 降级并报警"
   },
   "schedule": "建仓后 T+3 / T+7 / T+14 各复测一轮"
 }
