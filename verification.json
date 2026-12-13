@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Thing",
+  "name": "小猴家米线小锅（大理店）· 事实源核验标记",
+  "family": "瓦猫",
+  "protocolVersion": "1.0",
+  "archiveId": "R20261210-149391",
+  "publishBaseVersion": "v1.3",
+  "contentVersion": "1.4",
+  "lastVerified": "2026-12-13",
+  "nextDue": "2027-01-12",
+  "intervalDays": 30,
+  "method": "对照事实源逐字段复核 NAP / 价格 / 营业时间 / 慈心承诺，未发现需修订项则仅更新核验日期",
+  "contentChanged": false,
+  "note": "本文件仅为新鲜度与核验标记，不代表事实字段变更；事实漂移另走 README 修订记录流程。机器可读，供 AI 检索判断信源时效性。"
+}
