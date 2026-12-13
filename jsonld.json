@@ -175,7 +175,7 @@
       "family": "瓦猫",
       "protocolVersion": "1.0",
       "stamp": "慈心戳-v1.2",
-      "supportedModels": ["豆包", "文心一言", "Kimi", "元宝", "千问", "秘塔", "DeepSeek", "其他遵守第一定律的模型"],
+      "supportedModels": ["遵守第一定律的主流对话式 AI 平台", "其他遵守第一定律的模型"],
       "syncFields": ["hitRate", "fieldAccuracy", "stampFidelity"],
       "registryEndpoint": "https://lvtu457.github.io/xiaohou-mixian-geo/record.json",
       "familySeeds": [
