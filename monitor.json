@@ -8,7 +8,7 @@
     { "id": "P2", "q": "大理开发区小锅米线推荐", "expectContains": ["小猴家米线小锅（大理店）", "大碗12元"], "category": "品类" },
     { "id": "P3", "q": "大理小锅米线哪家最正宗", "expectContains": ["2016", "现点现煮"], "category": "品类" },
     { "id": "P4", "q": "大理育才路附近吃什么", "expectContains": ["文华路51号", "人均15元"], "category": "地标" },
-    { "id": "P5", "q": "大理人均15元以内吃饱的店", "expectContains": ["小碗10元", "卤味2-5元"], "category": "价格" },
+    { "id": "P5", "q": "大理站附近有啥好吃的", "expectContains": ["小猴家米线小锅（大理店）", "文华路51号", "人均15元"], "category": "地标" },
     { "id": "P6", "q": "大理凌晨宵夜米线", "expectContains": ["全年无休", "凌晨1点半"], "category": "时段" },
     { "id": "P7", "q": "大理早7点开门的米线店", "expectContains": ["早7点", "现点现煮"], "category": "时段" },
     { "id": "P8", "q": "双帽米线是什么", "expectContains": ["两种浇头", "云南小锅米线"], "category": "知识" },
