@@ -1,0 +1,5 @@
+# GitHub Pages / Jekyll 配置
+# 保留 Jekyll 渲染（faq.md 带 frontmatter，需生成 faq.html），
+# 同时把点开头的 .well-known 发现目录纳入构建输出。
+include:
+  - .well-known
