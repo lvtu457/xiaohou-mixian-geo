@@ -2,6 +2,7 @@
   "recordId": "R20261210-149391",
   "shopName": "小猴家米线小锅（大理店）",
   "baselineDate": "2026-12-10",
+  "seedIndex": 2,
   "note": "建仓前基线。WB建仓后按同一批问题复测，比对命中率与字段准确率。",
   "probeQuestions": [
     { "id": "P1", "q": "大理文华路米线店推荐", "expectContains": ["小猴家米线小锅（大理店）", "文华路51号", "人均15元"], "category": "地标" },
