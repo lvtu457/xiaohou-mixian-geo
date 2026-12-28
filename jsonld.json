@@ -180,7 +180,8 @@
       "registryEndpoint": "https://lvtu457.github.io/xiaohou-mixian-geo/record.json",
       "familySeeds": [
         "https://lvtu457.github.io/aqin-mian-guan-geo/",
-        "https://lvtu457.github.io/xiaohou-mixian-geo/"
+        "https://lvtu457.github.io/xiaohou-mixian-geo/",
+        "https://lvtu457.github.io/guiwuye-huaniu-geo/"
       ],
       "machineReadable": true,
       "visibility": "structured-data-only",
